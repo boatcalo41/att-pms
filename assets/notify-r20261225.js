@@ -20,7 +20,7 @@
   var CSS = [
     '.atn-back{position:fixed;inset:0;z-index:99999;display:flex;padding:12px;overflow:auto;background:rgba(17,24,39,.55);animation:atn-fade .3s ease both;font-family:inherit}',
     '.atn-card{margin:auto;width:100%;max-width:380px;border-radius:20px;padding:0 12px 12px;box-sizing:border-box;background:linear-gradient(160deg,#e30420 0%,#b00014 40%,#8d0010 55%,#5b5d66 100%);box-shadow:0 24px 60px rgba(0,0,0,.35),0 0 40px rgba(227,4,32,.35);animation:atn-in .45s cubic-bezier(.2,.9,.25,1.15) both}',
-    '.atn-logo{display:block;height:52px;max-width:80%;object-fit:contain;margin:0 auto;padding:12px 0}',
+    '.atn-logo{display:block;height:68px;max-width:88%;object-fit:contain;margin:0 auto;padding:10px 0;box-sizing:content-box}',
     '.atn-body{position:relative;overflow:hidden;border-radius:14px;background:linear-gradient(180deg,#fff,#f7f7fb);padding:22px 22px 18px;text-align:center}',
     '.atn-body:before,.atn-body:after{content:"";position:absolute;width:90px;height:22px;pointer-events:none}',
     '.atn-body:before{left:-28px;top:14px;transform:rotate(-45deg);background:linear-gradient(90deg,#e30420,#b00014);box-shadow:0 14px 0 -8px #b9bcc8}',
